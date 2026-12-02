@@ -17,3 +17,4 @@ Each one covers recon, exploitation, privilege escalation, root causes with fixe
 | [Brooklyn Nine Nine](tryhackme-brooklyn-nine-nine.md) | TryHackMe | Easy | Two paths: anonymous FTP + SSH brute force → `sudo less`; steganography cracking (stegseek) → `sudo nano` |
 | [Mr Robot CTF](tryhackme-mr-robot.md) | TryHackMe | Medium | robots.txt leak, WordPress username enumeration + hydra `http-post-form`, wordlist dedup, theme editor RCE, MD5 cracking, SUID `nmap --interactive` |
 | [Wonderland](tryhackme-wonderland.md) | TryHackMe | Medium | steghide, creds in HTML source, Python library hijacking, PATH hijacking in a custom SUID binary, `cap_setuid` on perl |
+| [Anonymous](tryhackme-anonymous.md) | TryHackMe | Medium | Anonymous writable FTP, cron script overwrite → Bash reverse shell, SUID `env` |
