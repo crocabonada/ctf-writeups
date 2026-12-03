@@ -19,3 +19,4 @@ Each one covers recon, exploitation, privilege escalation, root causes with fixe
 | [Wonderland](tryhackme-wonderland.md) | TryHackMe | Medium | steghide, creds in HTML source, Python library hijacking, PATH hijacking in a custom SUID binary, `cap_setuid` on perl |
 | [Anonymous](tryhackme-anonymous.md) | TryHackMe | Medium | Anonymous writable FTP, cron script overwrite → Bash reverse shell, SUID `env` |
 | [Relevant](tryhackme-relevant.md) | TryHackMe | Medium | **Windows.** SMB share enumeration, base64-encoded credentials, IIS on a non-standard port, ASPX reverse shell, `SeImpersonatePrivilege` → PrintSpoofer |
+| [Ice](tryhackme-ice.md) | TryHackMe | Easy | **Windows.** Icecast RCE (CVE-2004-1561), Metasploit local exploit suggester, UAC bypass, token privileges, process migration, credential dumping with Kiwi/Mimikatz |
