@@ -20,3 +20,4 @@ Each one covers recon, exploitation, privilege escalation, root causes with fixe
 | [Anonymous](tryhackme-anonymous.md) | TryHackMe | Medium | Anonymous writable FTP, cron script overwrite → Bash reverse shell, SUID `env` |
 | [Relevant](tryhackme-relevant.md) | TryHackMe | Medium | **Windows.** SMB share enumeration, base64-encoded credentials, IIS on a non-standard port, ASPX reverse shell, `SeImpersonatePrivilege` → PrintSpoofer |
 | [Ice](tryhackme-ice.md) | TryHackMe | Easy | **Windows.** Icecast RCE (CVE-2004-1561), Metasploit local exploit suggester, UAC bypass, token privileges, process migration, credential dumping with Kiwi/Mimikatz |
+| [Blaster](tryhackme-blaster.md) | TryHackMe | Easy | **Windows.** Wordlist escalation, credentials in a blog comment, RDP access, `whoami /priv` and `/groups`, file transfer over `impacket-smbserver`, wesng, CVE-2019-1388 UAC certificate dialog |
