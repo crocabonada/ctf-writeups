@@ -21,3 +21,4 @@ Each one covers recon, exploitation, privilege escalation, root causes with fixe
 | [Relevant](tryhackme-relevant.md) | TryHackMe | Medium | **Windows.** SMB share enumeration, base64-encoded credentials, IIS on a non-standard port, ASPX reverse shell, `SeImpersonatePrivilege` → PrintSpoofer |
 | [Ice](tryhackme-ice.md) | TryHackMe | Easy | **Windows.** Icecast RCE (CVE-2004-1561), Metasploit local exploit suggester, UAC bypass, token privileges, process migration, credential dumping with Kiwi/Mimikatz |
 | [Blaster](tryhackme-blaster.md) | TryHackMe | Easy | **Windows.** Wordlist escalation, credentials in a blog comment, RDP access, `whoami /priv` and `/groups`, file transfer over `impacket-smbserver`, wesng, CVE-2019-1388 UAC certificate dialog |
+| [Blue](tryhackme-blue.md) | TryHackMe | Easy | **Windows.** `nmap --script vuln`, EternalBlue / MS17-010 (CVE-2017-0143), shell-to-meterpreter upgrade, `hashdump`, NTLM cracking with John |
