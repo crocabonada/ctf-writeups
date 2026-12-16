@@ -9,6 +9,7 @@ Each one covers recon, exploitation, privilege escalation, root causes with fixe
 | [Simple CTF](tryhackme-simple-ctf.md) | TryHackMe | Easy | Anonymous FTP, CMS Made Simple SQLi (CVE-2019-9053), hash cracking, `sudo vim` |
 | [RootMe](tryhackme-rootme.md) | TryHackMe | Easy | Upload filter bypass (`.phtml`), PHP reverse shell, SUID python |
 | [Vulnversity](tryhackme-vulnversity.md) | TryHackMe | Easy | Full port scan (web on a non-standard port), upload filter bypass (`.phtml`), PHP reverse shell, SUID `systemctl` privilege escalation |
+| [Tomghost](tryhackme-tomghost.md) | TryHackMe | Easy | Apache Tomcat AJP file read (Ghostcat, CVE-2020-1938), creds in `web.xml`, PGP private-key cracking (`gpg2john`) and decryption, `sudo zip` shell escape |
 | [Pickle Rick](tryhackme-pickle-rick.md) | TryHackMe | Easy | Creds in HTML source and robots.txt, command panel filter bypass, `sudo` NOPASSWD ALL |
 | [Startup](tryhackme-startup.md) | TryHackMe | Easy | Writable anonymous FTP → web shell, PCAP analysis (Wireshark), cron + writable script |
 | [Bounty Hacker](tryhackme-bounty-hacker.md) | TryHackMe | Easy | Anonymous FTP, SSH brute force with a found wordlist, `sudo tar` |
