@@ -10,6 +10,7 @@ Each one covers recon, exploitation, privilege escalation, root causes with fixe
 | [RootMe](tryhackme-rootme.md) | TryHackMe | Easy | Upload filter bypass (`.phtml`), PHP reverse shell, SUID python |
 | [Vulnversity](tryhackme-vulnversity.md) | TryHackMe | Easy | Full port scan (web on a non-standard port), upload filter bypass (`.phtml`), PHP reverse shell, SUID `systemctl` privilege escalation |
 | [Tomghost](tryhackme-tomghost.md) | TryHackMe | Easy | Apache Tomcat AJP file read (Ghostcat, CVE-2020-1938), creds in `web.xml`, PGP private-key cracking (`gpg2john`) and decryption, `sudo zip` shell escape |
+| [Cyborg](tryhackme-cyborg.md) | TryHackMe | Easy | Web-exposed Squid `htpasswd` (apr1) cracking, BorgBackup repository extraction, credentials in a backup, sudo on a custom script → command injection |
 | [Pickle Rick](tryhackme-pickle-rick.md) | TryHackMe | Easy | Creds in HTML source and robots.txt, command panel filter bypass, `sudo` NOPASSWD ALL |
 | [Startup](tryhackme-startup.md) | TryHackMe | Easy | Writable anonymous FTP → web shell, PCAP analysis (Wireshark), cron + writable script |
 | [Bounty Hacker](tryhackme-bounty-hacker.md) | TryHackMe | Easy | Anonymous FTP, SSH brute force with a found wordlist, `sudo tar` |
